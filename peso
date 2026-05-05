@@ -1,0 +1,9 @@
+# Pedir peso y estatura al usuario
+peso = float(input("Introduce tu peso en kg: "))
+estatura = float(input("Introduce tu estatura en metros: "))
+
+# Calcular el IMC (peso dividido por la estatura al cuadrado)
+imc = peso / (estatura ** 2)
+
+# Mostrar el resultado redondeado a dos decimales
+print(f"Tu índice de masa corporal es {round(imc, 2)}")
